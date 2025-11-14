@@ -1,0 +1,5 @@
+matplotlib>=3.5.0
+seaborn
+numpy
+pandas
+
